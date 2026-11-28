@@ -82,13 +82,6 @@ KeyLogger/
 
 *The structure above reflects the files described in the original project. Update it if your repository contains additional source files.*
 
-## Screenshots
-
-Add screenshots of the project running in an isolated, authorized test environment.
-
-| Application | Event Log |
-|---|---|
-| `![Application Screenshot](screenshots/application.png)` | `![Log Screenshot](screenshots/log-output.png)` |
 
 ## Security Considerations
 
